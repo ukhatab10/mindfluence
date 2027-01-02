@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ukhatab10.github.io/mindfluence/</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ukhatab10.github.io/mindfluence/</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <url><loc>https://ukhatab10.github.io/mindfluence/about.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://ukhatab10.github.io/mindfluence/contact.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://ukhatab10.github.io/mindfluence/privacy-policy.html</loc><lastmod>2026-12-09</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
@@ -25,4 +25,7 @@
   <url><loc>https://ukhatab10.github.io/mindfluence/articles/mere-exposure-effect-marketing.html</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ukhatab10.github.io/mindfluence/articles/peak-end-rule-marketing.html</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
   <url><loc>https://ukhatab10.github.io/mindfluence/articles/zero-price-effect-marketing.html</loc><lastmod>2027-01-01</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ukhatab10.github.io/mindfluence/articles/default-effect-marketing.html</loc><lastmod>2027-01-02</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ukhatab10.github.io/mindfluence/articles/halo-effect-marketing.html</loc><lastmod>2027-01-02</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ukhatab10.github.io/mindfluence/articles/von-restorff-effect-marketing.html</loc><lastmod>2027-01-02</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
 </urlset>
